@@ -1,0 +1,47 @@
+﻿@model List<DataAccess.Entities.Car>
+
+<h1>Cars List</h1>
+
+@if (Model.Any())
+{
+    <p>Total cars: @Model.Count</p>
+}
+else
+{
+    <p>No cars found.</p>
+}
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+    @foreach (var car in Model)
+    {
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="@(car.ImageUrl ?? "https://static.vecteezy.com/system/resources/thumbnails/004/141/669/small_2x/no-photo-or-blank-image-icon-loading-images-or-missing-image-mark-image-not-available-or-image-coming-soon-sign-simple-nature-silhouette-in-frame-isolated-illustration-vector.jpg")"
+                     alt="Car Image" class="card-img-top" style="max-height: 200px; object-fit: cover;" />
+
+                <div class="card-body">
+                    <h5 class="card-title">@car.Make @car.Model (@car.Year)</h5>
+                    <p class="card-text">
+                        <strong>Category:</strong> @car.CarCategory?.Name <br />
+                        <strong>Mileage:</strong> @car.Mileage km <br />
+                        <span class="badge bg-success">@car.Price $</span>
+                    </p>
+                </div>
+
+                <div class="card-footer d-flex justify-content-between">
+                    <a asp-action="Details" asp-route-id="@car.Id" class="btn btn-dark btn-sm">
+                        <i class="bi bi-eye"></i> Details
+                    </a>
+                    <a asp-action="Edit" asp-route-id="@car.Id" class="btn btn-warning btn-sm">
+                        <i class="bi bi-pen"></i> Edit
+                    </a>
+                    <a asp-action="Delete" asp-route-id="@car.Id" class="btn btn-danger btn-sm">
+                        <i class="bi bi-trash3"></i> Delete
+                    </a>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<a asp-action="Create" type="button" class="btn btn-primary mt-4">Add New Car</a>

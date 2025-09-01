@@ -1,0 +1,30 @@
+﻿@model DataAccess.Entities.Car
+
+<div class="text-center">
+    <div class="card shadow">
+        <div class="card-header bg-dark text-white">
+            Car Details
+        </div>
+        <div class="card-body">
+            <div class="mb-3">
+                <img src="@(Model.ImageUrl ?? "https://static.vecteezy.com/system/resources/thumbnails/004/141/669/small_2x/no-photo-or-blank-image-icon-loading-images-or-missing-image-mark-image-not-available-or-image-coming-soon-sign-simple-nature-silhouette-in-frame-isolated-illustration-vector.jpg")"
+                     alt="Car Image" class="img-fluid rounded" style="max-height: 300px;" />
+            </div>
+
+            <h3 class="card-title">@Model.Make @Model.Model (@Model.Year)</h3>
+
+            <p class="card-text">
+                <strong>Category:</strong> @Model.CarCategory?.Name <br />
+                <strong>Mileage:</strong> @Model.Mileage km <br />
+                <strong>Fuel Type:</strong> @Model.FuelType <br />
+                <strong>Transmission:</strong> @Model.Transmission <br />
+            </p>
+
+            <h4>
+                <span class="badge bg-success">@Model.Price $</span>
+            </h4>
+
+            <a asp-action="Index" class="btn btn-secondary mt-3">Back</a>
+        </div>
+    </div>
+</div>

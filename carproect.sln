@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "carproect", "carproect\carproect.csproj", "{95F707A2-0BED-49C3-B575-14A8E2143756}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess", "DataAccess\DataAccess.csproj", "{0D9FEA2B-A5A0-42C3-8E3A-37F24901649B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{95F707A2-0BED-49C3-B575-14A8E2143756}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95F707A2-0BED-49C3-B575-14A8E2143756}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95F707A2-0BED-49C3-B575-14A8E2143756}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95F707A2-0BED-49C3-B575-14A8E2143756}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D9FEA2B-A5A0-42C3-8E3A-37F24901649B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D9FEA2B-A5A0-42C3-8E3A-37F24901649B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D9FEA2B-A5A0-42C3-8E3A-37F24901649B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D9FEA2B-A5A0-42C3-8E3A-37F24901649B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
